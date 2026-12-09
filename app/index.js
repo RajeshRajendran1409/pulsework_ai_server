@@ -1,4 +1,4 @@
-const app = require('.');
+const app = require('./app');
 const { connectDB } = require('./config/db');
 const { PORT, MONGODB_URI } = require('./config/env');
 
