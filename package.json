@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node app/index.js",
-    "dev": "nodemon index.js",
+    "dev": "nodemon app/index.js",
     "seed": "node config/seed.js",
     "test": "node --test tests/*.test.js"
   },
